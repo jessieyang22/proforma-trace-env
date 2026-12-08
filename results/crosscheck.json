@@ -1,0 +1,62 @@
+{
+  "clean_workbooks": 200,
+  "formula_cells_checked": 45400,
+  "cells_matched": 45400,
+  "cell_match_rate": 1.0,
+  "workbooks_fully_matched": 200,
+  "bugged_workbooks": 200,
+  "bugged_metrics_checked": 1200,
+  "bugged_metrics_matched": 1196,
+  "relative_tolerance": 1e-06,
+  "first_misses": [],
+  "bugged_misses": [
+    {
+      "task_bug": {
+        "type": "off_by_one",
+        "cell": "Pro Forma!E28",
+        "original": "=Assumptions!$C$5*Assumptions!$C$24*(1+Assumptions!$C$26)",
+        "bugged": "=Assumptions!$C$5*Assumptions!$C$25*(1+Assumptions!$C$26)",
+        "where": "series"
+      },
+      "metric": "levered_irr",
+      "libreoffice": "#N/A",
+      "helper": -0.8713405406736559
+    },
+    {
+      "task_bug": {
+        "type": "off_by_one",
+        "cell": "Pro Forma!E28",
+        "original": "=Assumptions!$C$5*Assumptions!$C$24*(1+Assumptions!$C$26)",
+        "bugged": "=Assumptions!$C$5*Assumptions!$C$25*(1+Assumptions!$C$26)",
+        "where": "series"
+      },
+      "metric": "lp_irr",
+      "libreoffice": "#N/A",
+      "helper": -0.8713405406736559
+    },
+    {
+      "task_bug": {
+        "type": "off_by_one",
+        "cell": "Pro Forma!E29",
+        "original": "=Assumptions!$C$25*(1+Assumptions!$C$26)",
+        "bugged": "=Assumptions!$C$25*(1+Assumptions!$C$25)",
+        "where": "series"
+      },
+      "metric": "levered_irr",
+      "libreoffice": "#N/A",
+      "helper": -0.5738519195336889
+    },
+    {
+      "task_bug": {
+        "type": "off_by_one",
+        "cell": "Pro Forma!E29",
+        "original": "=Assumptions!$C$25*(1+Assumptions!$C$26)",
+        "bugged": "=Assumptions!$C$25*(1+Assumptions!$C$25)",
+        "where": "series"
+      },
+      "metric": "lp_irr",
+      "libreoffice": "#N/A",
+      "helper": -0.5738519195336889
+    }
+  ]
+}

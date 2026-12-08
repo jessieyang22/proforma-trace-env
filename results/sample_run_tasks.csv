@@ -1,0 +1,411 @@
+answer,answer_cell,bug_cell,bug_type,cell_ok,expected,family,fix_ok,metric,moves_headline,score,series_cell,solver,source,stale,task_id
+0.119356586249656,,,,,0.1193565862493457,compute,,levered_irr,,1.0,,label_lookup,generated,False,compute-0000
+1.6861518805025,,,,,1.6861518805024955,compute,,equity_multiple,,1.0,,label_lookup,generated,False,compute-0001
+1.31851539786732,,,,,1.318515397867315,compute,,y1_dscr,,1.0,,label_lookup,generated,False,compute-0002
+3250093.17038389,,,,,3250093.170383893,compute,,exit_value,,1.0,,label_lookup,generated,False,compute-0003
+0.0979821140678701,,,,,0.09798211406782198,compute,,lp_irr,,1.0,,label_lookup,generated,False,compute-0004
+0.0939334807667253,,,,,0.09393348076667415,compute,,levered_irr,,1.0,,label_lookup,generated,False,compute-0005
+1.71650507795182,,,,,1.7165050779518187,compute,,equity_multiple,,1.0,,label_lookup,generated,False,compute-0006
+1.1693985967501,,,,,1.1693985967500948,compute,,y1_dscr,,1.0,,label_lookup,generated,False,compute-0007
+5071901.05875825,,,,,5071901.0587582495,compute,,exit_value,,1.0,,label_lookup,generated,False,compute-0008
+0.136359542988665,,,,,0.1363595429884477,compute,,lp_irr,,1.0,,label_lookup,generated,False,compute-0009
+0.0521267403022278,,,,,0.05212674030248502,compute,,levered_irr,,1.0,,label_lookup,generated,False,compute-0010
+2.32205706407224,,,,,2.3220570640722378,compute,,equity_multiple,,1.0,,label_lookup,generated,False,compute-0011
+1.09847143532581,,,,,1.0984714353258065,compute,,y1_dscr,,1.0,,label_lookup,generated,False,compute-0012
+16740697.0124682,,,,,16740697.012468182,compute,,exit_value,,1.0,,label_lookup,generated,False,compute-0013
+0.0626113593216248,,,,,0.06261135932134743,compute,,lp_irr,,1.0,,label_lookup,generated,False,compute-0014
+0.139630220931845,,,,,0.13963022093157368,compute,,levered_irr,,1.0,,label_lookup,generated,False,compute-0015
+0.960122212324247,,,,,0.9601222123242467,compute,,equity_multiple,,1.0,,label_lookup,generated,False,compute-0016
+1.20803519410541,,,,,1.208035194105405,compute,,y1_dscr,,1.0,,label_lookup,generated,False,compute-0017
+19856905.5144114,,,,,19856905.514411412,compute,,exit_value,,1.0,,label_lookup,generated,False,compute-0018
+0.111455985387908,,,,,0.11145598538765364,compute,,lp_irr,,1.0,,label_lookup,generated,False,compute-0019
+0.0999756163430151,,,,,0.09997561634276358,compute,,levered_irr,,1.0,,label_lookup,generated,False,compute-0020
+2.85784642056654,,,,,2.8578464205665384,compute,,equity_multiple,,1.0,,label_lookup,generated,False,compute-0021
+1.47669181534068,,,,,1.476691815340682,compute,,y1_dscr,,1.0,,label_lookup,generated,False,compute-0022
+14539090.146969,,,,,14539090.146969043,compute,,exit_value,,1.0,,label_lookup,generated,False,compute-0023
+0.072532169160012,,,,,0.07253216915995972,compute,,lp_irr,,1.0,,label_lookup,generated,False,compute-0024
+0.0672446869995457,,,,,0.06724468699923897,compute,,levered_irr,,1.0,,label_lookup,generated,False,compute-0025
+1.81547431550123,,,,,1.8154743155012336,compute,,equity_multiple,,1.0,,label_lookup,generated,False,compute-0026
+1.18395735717084,,,,,1.1839573571708355,compute,,y1_dscr,,1.0,,label_lookup,generated,False,compute-0027
+27285349.0802688,,,,,27285349.08026883,compute,,exit_value,,1.0,,label_lookup,generated,False,compute-0028
+0.153422161444949,,,,,0.1534221614451709,compute,,lp_irr,,1.0,,label_lookup,generated,False,compute-0029
+0.129682208630654,,,,,0.12968220863052882,compute,,levered_irr,,1.0,,label_lookup,generated,False,compute-0030
+2.10195931333743,,,,,2.1019593133374337,compute,,equity_multiple,,1.0,,label_lookup,generated,False,compute-0031
+1.36056143638277,,,,,1.3605614363827698,compute,,y1_dscr,,1.0,,label_lookup,generated,False,compute-0032
+26085732.8173418,,,,,26085732.817341782,compute,,exit_value,,1.0,,label_lookup,generated,False,compute-0033
+0.118785865679131,,,,,0.11878586567911972,compute,,lp_irr,,1.0,,label_lookup,generated,False,compute-0034
+0.179183853843927,,,,,0.17918385384417512,compute,,levered_irr,,1.0,,label_lookup,generated,False,compute-0035
+2.67287242839521,,,,,2.672872428395208,compute,,equity_multiple,,1.0,,label_lookup,generated,False,compute-0036
+1.27498897376475,,,,,1.2749889737647448,compute,,y1_dscr,,1.0,,label_lookup,generated,False,compute-0037
+7571782.48604521,,,,,7571782.486045209,compute,,exit_value,,1.0,,label_lookup,generated,False,compute-0038
+0.0607890026862504,,,,,0.060789002686371094,compute,,lp_irr,,1.0,,label_lookup,generated,False,compute-0039
+0.173268654900159,,,,,0.17326865490033494,compute,,levered_irr,,1.0,,label_lookup,generated,False,compute-0040
+2.69160219434151,,,,,2.6916021943415114,compute,,equity_multiple,,1.0,,label_lookup,generated,False,compute-0041
+1.18799341884836,,,,,1.18799341884836,compute,,y1_dscr,,1.0,,label_lookup,generated,False,compute-0042
+5471931.47074727,,,,,5471931.470747269,compute,,exit_value,,1.0,,label_lookup,generated,False,compute-0043
+0.143506101953776,,,,,0.1435061019538349,compute,,lp_irr,,1.0,,label_lookup,generated,False,compute-0044
+0.0666692522800049,,,,,0.0666692522798851,compute,,levered_irr,,1.0,,label_lookup,generated,False,compute-0045
+2.17492468623565,,,,,2.1749246862356473,compute,,equity_multiple,,1.0,,label_lookup,generated,False,compute-0046
+1.27516793558754,,,,,1.2751679355875403,compute,,y1_dscr,,1.0,,label_lookup,generated,False,compute-0047
+16707072.9479094,,,,,16707072.947909435,compute,,exit_value,,1.0,,label_lookup,generated,False,compute-0048
+0.173282714794806,,,,,0.17328271479490037,compute,,lp_irr,,1.0,,label_lookup,generated,False,compute-0049
+0.116801638890156,,,,,0.11680163889044898,compute,,levered_irr,,1.0,,label_lookup,generated,False,compute-0050
+1.60847687710842,,,,,1.6084768771084201,compute,,equity_multiple,,1.0,,label_lookup,generated,False,compute-0051
+1.09878026662545,,,,,1.0987802666254465,compute,,y1_dscr,,1.0,,label_lookup,generated,False,compute-0052
+16694733.8025097,,,,,16694733.802509695,compute,,exit_value,,1.0,,label_lookup,generated,False,compute-0053
+0.108374544751982,,,,,0.10837454475210928,compute,,lp_irr,,1.0,,label_lookup,generated,False,compute-0054
+0.0875018894410688,,,,,0.08750188944132181,compute,,levered_irr,,1.0,,label_lookup,generated,False,compute-0055
+1.21032685113333,,,,,1.2103268511333285,compute,,equity_multiple,,1.0,,label_lookup,generated,False,compute-0056
+1.04611651245967,,,,,1.0461165124596656,compute,,y1_dscr,,1.0,,label_lookup,generated,False,compute-0057
+18473834.1933592,,,,,18473834.19335917,compute,,exit_value,,1.0,,label_lookup,generated,False,compute-0058
+0.222302933563009,,,,,0.2223029335627646,compute,,lp_irr,,1.0,,label_lookup,generated,False,compute-0059
+0.0989883870167072,,,,,0.09898838701688953,compute,,levered_irr,,1.0,,label_lookup,generated,False,compute-0060
+2.66783685882716,,,,,2.6678368588271604,compute,,equity_multiple,,1.0,,label_lookup,generated,False,compute-0061
+1.21052595935453,,,,,1.210525959354533,compute,,y1_dscr,,1.0,,label_lookup,generated,False,compute-0062
+11968612.0577623,,,,,11968612.05776234,compute,,exit_value,,1.0,,label_lookup,generated,False,compute-0063
+0.189567639375528,,,,,0.1895676393756215,compute,,lp_irr,,1.0,,label_lookup,generated,False,compute-0064
+0.266074749220972,,,,,0.26607474922082097,compute,,levered_irr,,1.0,,label_lookup,generated,False,compute-0065
+2.04979078653922,,,,,2.0497907865392158,compute,,equity_multiple,,1.0,,label_lookup,generated,False,compute-0066
+1.04857155295165,,,,,1.0485715529516504,compute,,y1_dscr,,1.0,,label_lookup,generated,False,compute-0067
+20416717.4190163,,,,,20416717.419016294,compute,,exit_value,,1.0,,label_lookup,generated,False,compute-0068
+0.14648775773347,,,,,0.14648775773315909,compute,,lp_irr,,1.0,,label_lookup,generated,False,compute-0069
+-0.016864601124268,,,,,-0.016864601124491174,compute,,levered_irr,,1.0,,label_lookup,generated,False,compute-0070
+1.76644084590645,,,,,1.7664408459064496,compute,,equity_multiple,,1.0,,label_lookup,generated,False,compute-0071
+1.03149544502997,,,,,1.0314954450299723,compute,,y1_dscr,,1.0,,label_lookup,generated,False,compute-0072
+16427702.3326588,,,,,16427702.33265879,compute,,exit_value,,1.0,,label_lookup,generated,False,compute-0073
+0.154949032082815,,,,,0.15494903208301447,compute,,lp_irr,,1.0,,label_lookup,generated,False,compute-0074
+0.0193124286949601,,,,,0.019312428694812755,compute,,levered_irr,,1.0,,label_lookup,generated,False,compute-0075
+2.43861814916915,,,,,2.4386181491691543,compute,,equity_multiple,,1.0,,label_lookup,generated,False,compute-0076
+1.21204918535548,,,,,1.2120491853554758,compute,,y1_dscr,,1.0,,label_lookup,generated,False,compute-0077
+4503579.24673042,,,,,4503579.246730418,compute,,exit_value,,1.0,,label_lookup,generated,False,compute-0078
+0.101720943227571,,,,,0.10172094322749692,compute,,lp_irr,,1.0,,label_lookup,generated,False,compute-0079
+0.0834104167665335,,,,,0.08341041676671432,compute,,levered_irr,,1.0,,label_lookup,generated,False,compute-0080
+1.66436932698023,,,,,1.6643693269802273,compute,,equity_multiple,,1.0,,label_lookup,generated,False,compute-0081
+1.07076154411812,,,,,1.07076154411812,compute,,y1_dscr,,1.0,,label_lookup,generated,False,compute-0082
+7826560.60234024,,,,,7826560.602340239,compute,,exit_value,,1.0,,label_lookup,generated,False,compute-0083
+0.0305418395917861,,,,,0.03054183959185275,compute,,lp_irr,,1.0,,label_lookup,generated,False,compute-0084
+0.157154889494546,,,,,0.15715488949452805,compute,,levered_irr,,1.0,,label_lookup,generated,False,compute-0085
+2.24971295807784,,,,,2.249712958077837,compute,,equity_multiple,,1.0,,label_lookup,generated,False,compute-0086
+1.29140699396995,,,,,1.2914069939699488,compute,,y1_dscr,,1.0,,label_lookup,generated,False,compute-0087
+21601347.0062585,,,,,21601347.00625852,compute,,exit_value,,1.0,,label_lookup,generated,False,compute-0088
+0.189389627552484,,,,,0.1893896275527598,compute,,lp_irr,,1.0,,label_lookup,generated,False,compute-0089
+0.0313202050030312,,,,,0.031320205002728814,compute,,levered_irr,,1.0,,label_lookup,generated,False,compute-0090
+0.796934076524819,,,,,0.7969340765248177,compute,,equity_multiple,,1.0,,label_lookup,generated,False,compute-0091
+1.49577727788775,,,,,1.4957772778877487,compute,,y1_dscr,,1.0,,label_lookup,generated,False,compute-0092
+19428071.102465,,,,,19428071.102465004,compute,,exit_value,,1.0,,label_lookup,generated,False,compute-0093
+0.0539373810895408,,,,,0.05393738108977481,compute,,lp_irr,,1.0,,label_lookup,generated,False,compute-0094
+0.0937393815125001,,,,,0.09373938151252015,compute,,levered_irr,,1.0,,label_lookup,generated,False,compute-0095
+3.15434900745757,,,,,3.1543490074575664,compute,,equity_multiple,,1.0,,label_lookup,generated,False,compute-0096
+1.18678012317005,,,,,1.1867801231700554,compute,,y1_dscr,,1.0,,label_lookup,generated,False,compute-0097
+10016949.6136766,,,,,10016949.613676628,compute,,exit_value,,1.0,,label_lookup,generated,False,compute-0098
+0.0994683438175755,,,,,0.0994683438174743,compute,,lp_irr,,1.0,,label_lookup,generated,False,compute-0099
+0.172995893187617,,,,,0.18470757689983164,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0000
+0.184707576899617,,,,,0.18470757689983164,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0000
+0.0106012467644433,,,,,-0.003411970255768095,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0001
+-0.00341197025591692,,,,,-0.003411970255768095,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0001
+0.156008686410697,,,,,0.13064390644607637,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0002
+0.130643906445774,,,,,0.13064390644607637,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0002
+0.131273839697546,,,,,0.15381405561862632,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0003
+0.153814055618782,,,,,0.15381405561862632,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0003
+0.153600176433497,,,,,0.13613082572658952,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0004
+0.136130825726557,,,,,0.13613082572658952,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0004
+0.109644568176051,,,,,0.1180579014026559,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0005
+0.118057901402537,,,,,0.1180579014026559,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0005
+0.159603426502032,,,,,0.14518832392514042,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0006
+0.145188323924971,,,,,0.14518832392514042,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0006
+0.104233873182581,,,,,0.09669562047874672,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0007
+0.0966956204785926,,,,,0.09669562047874672,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0007
+0.12577133031518,,,,,0.1381333552427449,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0008
+0.138133355242848,,,,,0.1381333552427449,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0008
+0.140819637135477,,,,,0.1344887907129228,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0009
+0.1344887907129,,,,,0.1344887907129228,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0009
+0.077417607740008,,,,,0.08468675490667599,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0010
+0.0846867549066718,,,,,0.08468675490667599,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0010
+0.148420236792337,,,,,0.1585826850219868,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0011
+0.158582685021885,,,,,0.1585826850219868,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0011
+0.121313421914701,,,,,0.1275897296737551,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0012
+0.127589729673553,,,,,0.1275897296737551,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0012
+0.0783261709947527,,,,,0.1063411220404529,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0013
+0.106341122040716,,,,,0.1063411220404529,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0013
+0.153322011888721,,,,,0.12875532208521429,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0014
+0.128755322085344,,,,,0.12875532208521429,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0014
+0.146726435558591,,,,,0.1702576634904019,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0015
+0.170257663490131,,,,,0.1702576634904019,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0015
+0.0808323464726221,,,,,0.09082671968691863,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0016
+0.0908267196866893,,,,,0.09082671968691863,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0016
+0.0083200109741245,,,,,0.03280033906141535,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0017
+0.0328003390614849,,,,,0.03280033906141535,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0017
+0.0371224936951345,,,,,0.045216014287572874,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0018
+0.0452160142874636,,,,,0.045216014287572874,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0018
+0.107670191044305,,,,,0.08813450531247294,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0019
+0.0881345053127166,,,,,0.08813450531247294,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0019
+0.130890838376308,,,,,0.15660792371613608,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0020
+0.156607923715858,,,,,0.15660792371613608,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0020
+0.150973242435365,,,,,0.11749819267598322,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0021
+0.117498192676162,,,,,0.11749819267598322,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0021
+0.10108755792682,,,,,0.12026116234292908,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0022
+0.120261162342796,,,,,0.12026116234292908,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0022
+0.0724418887923005,,,,,0.047820377782562325,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0023
+0.0478203777822374,,,,,0.047820377782562325,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0023
+0.0945236535596946,,,,,0.09176113287515952,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0024
+0.0917611328752253,,,,,0.09176113287515952,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0024
+0.0970623672602171,,,,,0.11604485862146441,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0025
+0.116044858621755,,,,,0.11604485862146441,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0025
+0.101885721157305,,,,,0.09086212150535311,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0026
+0.0908621215054255,,,,,0.09086212150535311,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0026
+0.148902206728332,,,,,0.15847469749505788,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0027
+0.15847469749531,,,,,0.15847469749505788,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0027
+0.0818470836821396,,,,,0.10652340496557339,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0028
+0.106523404965389,,,,,0.10652340496557339,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0028
+0.141511336846943,,,,,0.161459728666754,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0029
+0.161459728666512,,,,,0.161459728666754,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0029
+0.140374364412724,,,,,0.15133353242172654,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0030
+0.151333532422018,,,,,0.15133353242172654,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0030
+0.175831046458514,,,,,0.21453286068640548,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0031
+0.214532860686516,,,,,0.21453286068640548,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0031
+0.132613261831873,,,,,0.1551981879492726,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0032
+0.15519818794907,,,,,0.1551981879492726,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0032
+0.151220934558205,,,,,0.13014930499815164,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0033
+0.130149304998256,,,,,0.13014930499815164,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0033
+0.134824107674367,,,,,0.12332075050541014,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0034
+0.123320750505469,,,,,0.12332075050541014,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0034
+0.0901287914879667,,,,,0.0448799718972881,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0035
+0.044879971897027,,,,,0.0448799718972881,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0035
+0.162198447955868,,,,,0.18166843524869442,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0036
+0.181668435248511,,,,,0.18166843524869442,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0036
+0.133739949084825,,,,,0.16381811608766694,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0037
+0.163818116087759,,,,,0.16381811608766694,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0037
+0.0545873010293641,,,,,0.05868757921174756,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0038
+0.0586875792120411,,,,,0.05868757921174756,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0038
+0.0941252191271067,,,,,0.10266739535551234,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0039
+0.102667395355207,,,,,0.10266739535551234,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0039
+0.0393408385930209,,,,,0.031360158838270084,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0040
+0.0313601588383461,,,,,0.031360158838270084,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0040
+0.124889281789231,,,,,0.13277181764961904,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0041
+0.132771817649414,,,,,0.13277181764961904,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0041
+0.0762399776128155,,,,,0.09702647073429965,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0042
+0.0970264707341572,,,,,0.09702647073429965,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0042
+0.101509281452572,,,,,0.11144165920455601,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0043
+0.111441659204585,,,,,0.11144165920455601,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0043
+0.158488612329268,,,,,0.13410033488753093,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0044
+0.134100334887715,,,,,0.13410033488753093,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0044
+0.0331339655695326,,,,,0.04756117285391347,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0045
+0.0475611728537205,,,,,0.04756117285391347,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0045
+0.143546667136506,,,,,0.16671453348943743,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0046
+0.166714533489165,,,,,0.16671453348943743,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0046
+0.159827131303255,,,,,0.16865286598433404,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0047
+0.16865286598453,,,,,0.16865286598433404,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0047
+0.123441777617777,,,,,0.1055410735757672,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0048
+0.105541073575716,,,,,0.1055410735757672,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0048
+0.118938824975006,,,,,0.10595160636658729,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0049
+0.105951606366326,,,,,0.10595160636658729,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0049
+0.0325202315191302,,,,,0.03726662455589599,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0050
+0.0372666245562068,,,,,0.03726662455589599,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0050
+0.0882472685362945,,,,,0.04897947440244332,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0051
+0.0489794744021898,,,,,0.04897947440244332,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0051
+0.213352300566568,,,,,0.19783304082265113,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0052
+0.197833040822911,,,,,0.19783304082265113,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0052
+0.137077479652644,,,,,0.1048238558757239,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0053
+0.104823855875893,,,,,0.1048238558757239,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0053
+0.0856610518086281,,,,,0.10021423915757188,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0054
+0.100214239157422,,,,,0.10021423915757188,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0054
+0.0963872091403156,,,,,0.08794966581878577,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0055
+0.0879496658184979,,,,,0.08794966581878577,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0055
+0.134550479199396,,,,,0.12947634939923225,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0056
+0.129476349399315,,,,,0.12947634939923225,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0056
+0.0628741988766908,,,,,0.030945222907285137,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0057
+0.0309452229073053,,,,,0.030945222907285137,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0057
+0.110574374898132,,,,,0.13938078146859106,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0058
+0.139380781468559,,,,,0.13938078146859106,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0058
+0.179728300307445,,,,,0.1862665713865086,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0059
+0.18626657138662,,,,,0.1862665713865086,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0059
+0.126997454429719,,,,,0.11537090120767934,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0060
+0.115370901207474,,,,,0.11537090120767934,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0060
+-0.0312280096649027,,,,,-0.06096402792853361,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0061
+-0.0609640279285378,,,,,-0.06096402792853361,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0061
+0.150522773394857,,,,,0.12635835238274773,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0062
+0.126358352382894,,,,,0.12635835238274773,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0062
+0.14501118398623,,,,,0.13802870372777104,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0063
+0.138028703727727,,,,,0.13802870372777104,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0063
+0.0712161379283858,,,,,0.08916808628045739,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0064
+0.089168086280515,,,,,0.08916808628045739,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0064
+0.15996296768073,,,,,0.14639180531278917,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0065
+0.14639180531266,,,,,0.14639180531278917,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0065
+0.144995110848132,,,,,0.15001144581697673,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0066
+0.15001144581695,,,,,0.15001144581697673,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0066
+0.0458927498870962,,,,,0.018694656037311234,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0067
+0.018694656037301,,,,,0.018694656037311234,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0067
+0.207006205484393,,,,,0.19468357169080064,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0068
+0.194683571691078,,,,,0.19468357169080064,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0068
+0.129465908678431,,,,,0.11300679253585907,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0069
+0.113006792535839,,,,,0.11300679253585907,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0069
+0.148766932077018,,,,,0.12580456762385972,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0070
+0.125804567624023,,,,,0.12580456762385972,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0070
+0.0588289625282804,,,,,0.024392279374913763,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0071
+0.0243922793749688,,,,,0.024392279374913763,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0071
+0.181883573803514,,,,,0.17395493960153224,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0072
+0.173954939601389,,,,,0.17395493960153224,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0072
+-0.017160967032106,,,,,-0.08021696026976918,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0073
+-0.0802169602700099,,,,,-0.08021696026976918,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0073
+0.0657498641641301,,,,,0.0692055983271748,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0074
+0.0692055983273607,,,,,0.0692055983271748,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0074
+0.159507867668616,,,,,0.13726183439314377,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0075
+0.137261834393336,,,,,0.13726183439314377,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0075
+0.175406314058615,,,,,0.19400916925544054,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0076
+0.194009169255277,,,,,0.19400916925544054,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0076
+0.113082521419305,,,,,0.12701843431923882,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0077
+0.127018434319101,,,,,0.12701843431923882,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0077
+0.0692348548837436,,,,,0.06409960224753683,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0078
+0.0640996022473593,,,,,0.06409960224753683,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0078
+0.089221390618141,,,,,0.07420909228808534,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0079
+0.0742090922883101,,,,,0.07420909228808534,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0079
+0.207993656965258,,,,,0.220377456906094,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0080
+0.220377456906284,,,,,0.220377456906094,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0080
+0.181875299369047,,,,,0.17393710960022496,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0081
+0.17393710960003,,,,,0.17393710960022496,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0081
+0.184092847639394,,,,,0.20758082375085357,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0082
+0.20758082375061,,,,,0.20758082375085357,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0082
+0.118824565140695,,,,,0.11010392205387656,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0083
+0.110103922053995,,,,,0.11010392205387656,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0083
+0.0896424703938862,,,,,0.08199802400366218,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0084
+0.0819980240039223,,,,,0.08199802400366218,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0084
+0.0669475954121154,,,,,0.11315942815421828,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0085
+0.11315942815442,,,,,0.11315942815421828,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0085
+0.12873407128909,,,,,0.11314210196649094,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0086
+0.113142101966191,,,,,0.11314210196649094,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0086
+0.0903519107175346,,,,,0.08132528967110966,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0087
+0.0813252896708911,,,,,0.08132528967110966,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0087
+0.126489878927303,,,,,0.1426608790258907,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0088
+0.142660879026099,,,,,0.1426608790258907,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0088
+0.151579016377862,,,,,0.14463827986231104,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0089
+0.144638279862255,,,,,0.14463827986231104,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0089
+0.141550068803196,,,,,0.13765967684744018,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0090
+0.137659676847616,,,,,0.13765967684744018,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0090
+0.113674275783901,,,,,0.12206996082038668,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0091
+0.122069960820281,,,,,0.12206996082038668,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0091
+0.117065177770177,,,,,0.1011500962080131,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0092
+0.101150096207766,,,,,0.1011500962080131,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0092
+0.0211618988890326,,,,,-0.000764942952461409,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0093
+-0.000764942952734399,,,,,-0.000764942952461409,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0093
+0.157797723656988,,,,,0.19992351082404775,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0094
+0.19992351082386,,,,,0.19992351082404775,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0094
+0.196308532860484,,,,,0.17690947548623526,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0095
+0.17690947548653,,,,,0.17690947548623526,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0095
+0.149017249561942,,,,,0.1428858003748959,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0096
+0.142885800375138,,,,,0.1428858003748959,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0096
+0.137745916812093,,,,,0.147084617808791,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0097
+0.147084617808753,,,,,0.147084617808791,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0097
+0.134709328860532,,,,,0.11840570705917705,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0098
+0.118405707059225,,,,,0.11840570705917705,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0098
+0.117863941317962,,,,,0.1415895135693236,whatif,,lp_irr,,0.0,,label_lookup,generated,True,whatif-0099
+0.141589513569457,,,,,0.1415895135693236,whatif,,lp_irr,,1.0,,edit_recalc,generated,False,whatif-0099
+,Pro Forma!D18,Pro Forma!F23,off_by_one,False,,find_bug,False,,True,0.0,True,pattern_break,generated,,find_bug-0000
+,Pro Forma!D18,Debt Schedule!G12,sign_flip,False,,find_bug,False,,False,0.0,True,pattern_break,generated,,find_bug-0001
+,Pro Forma!G22,Pro Forma!G22,plug,True,,find_bug,True,,True,1.0,True,pattern_break,generated,,find_bug-0002
+,Pro Forma!D18,Pro Forma!H28,wrong_year,False,,find_bug,False,,True,0.0,True,pattern_break,generated,,find_bug-0003
+,Pro Forma!D18,Assumptions!C38,off_by_one,False,,find_bug,False,,True,0.0,False,pattern_break,generated,,find_bug-0004
+,Pro Forma!D18,Pro Forma!H54,sign_flip,False,,find_bug,False,,True,0.0,False,pattern_break,generated,,find_bug-0005
+,Waterfall!C21,Waterfall!C21,plug,True,,find_bug,False,,False,0.5,False,pattern_break,generated,,find_bug-0006
+,Pro Forma!D18,Waterfall!C15,wrong_year,False,,find_bug,False,,False,0.0,False,pattern_break,generated,,find_bug-0007
+,Debt Schedule!D12,Debt Schedule!D12,off_by_one,True,,find_bug,True,,False,1.0,True,pattern_break,generated,,find_bug-0008
+,Debt Schedule!E12,Debt Schedule!E12,sign_flip,True,,find_bug,True,,False,1.0,True,pattern_break,generated,,find_bug-0009
+,Pro Forma!G40,Pro Forma!G40,plug,True,,find_bug,True,,False,1.0,True,pattern_break,generated,,find_bug-0010
+,Pro Forma!D18,Pro Forma!E29,wrong_year,False,,find_bug,False,,False,0.0,True,pattern_break,generated,,find_bug-0011
+,Pro Forma!D18,Waterfall!C10,off_by_one,False,,find_bug,False,,True,0.0,False,pattern_break,generated,,find_bug-0012
+,Pro Forma!D18,Waterfall!C31,sign_flip,False,,find_bug,False,,True,0.0,False,pattern_break,generated,,find_bug-0013
+,Pro Forma!D18,Assumptions!C8,plug,False,,find_bug,False,,True,0.0,False,pattern_break,generated,,find_bug-0014
+,Pro Forma!D18,Waterfall!C15,wrong_year,False,,find_bug,False,,False,0.0,False,pattern_break,generated,,find_bug-0015
+,Pro Forma!G22,Pro Forma!G22,off_by_one,True,,find_bug,True,,True,1.0,True,pattern_break,generated,,find_bug-0016
+,Debt Schedule!D11,Debt Schedule!D11,sign_flip,True,,find_bug,True,,True,1.0,True,pattern_break,generated,,find_bug-0017
+,Pro Forma!E21,Pro Forma!E21,plug,True,,find_bug,True,,False,1.0,True,pattern_break,generated,,find_bug-0018
+,Pro Forma!D18,Pro Forma!F23,wrong_year,False,,find_bug,False,,False,0.0,True,pattern_break,generated,,find_bug-0019
+,Pro Forma!D18,Pro Forma!D35,off_by_one,False,,find_bug,False,,False,0.0,False,pattern_break,generated,,find_bug-0020
+,Pro Forma!D18,Returns!C26,sign_flip,False,,find_bug,False,,True,0.0,False,pattern_break,generated,,find_bug-0021
+,Pro Forma!C58,Pro Forma!C58,plug,True,,find_bug,False,,True,0.5,False,pattern_break,generated,,find_bug-0022
+,Pro Forma!D18,Waterfall!C15,wrong_year,False,,find_bug,False,,True,0.0,False,pattern_break,generated,,find_bug-0023
+,Pro Forma!D18,Debt Schedule!G10,off_by_one,False,,find_bug,False,,False,0.0,True,pattern_break,generated,,find_bug-0024
+,Pro Forma!G41,Pro Forma!G41,sign_flip,True,,find_bug,True,,True,1.0,True,pattern_break,generated,,find_bug-0025
+,Pro Forma!D45,Pro Forma!D45,plug,True,,find_bug,True,,False,1.0,True,pattern_break,generated,,find_bug-0026
+,Pro Forma!D18,Pro Forma!E29,wrong_year,False,,find_bug,False,,False,0.0,True,pattern_break,generated,,find_bug-0027
+,Pro Forma!D18,Waterfall!C11,off_by_one,False,,find_bug,False,,True,0.0,False,pattern_break,generated,,find_bug-0028
+,Pro Forma!D18,Assumptions!C34,sign_flip,False,,find_bug,False,,True,0.0,False,pattern_break,generated,,find_bug-0029
+,Pro Forma!H50,Pro Forma!H50,plug,True,,find_bug,False,,True,0.5,False,pattern_break,generated,,find_bug-0030
+,Pro Forma!D18,Waterfall!C19,wrong_year,False,,find_bug,False,,False,0.0,False,pattern_break,generated,,find_bug-0031
+,Pro Forma!F22,Pro Forma!F22,off_by_one,True,,find_bug,True,,True,1.0,True,pattern_break,generated,,find_bug-0032
+,Pro Forma!F41,Pro Forma!F41,sign_flip,True,,find_bug,True,,True,1.0,True,pattern_break,generated,,find_bug-0033
+,Pro Forma!G58,Pro Forma!G58,plug,True,,find_bug,True,,False,1.0,True,pattern_break,generated,,find_bug-0034
+,Pro Forma!D18,Pro Forma!F28,wrong_year,False,,find_bug,False,,False,0.0,True,pattern_break,generated,,find_bug-0035
+,Pro Forma!D18,Waterfall!C27,off_by_one,False,,find_bug,False,,True,0.0,False,pattern_break,generated,,find_bug-0036
+,Pro Forma!D18,Waterfall!C25,sign_flip,False,,find_bug,False,,True,0.0,False,pattern_break,generated,,find_bug-0037
+,Pro Forma!H55,Pro Forma!H55,plug,True,,find_bug,False,,True,0.5,False,pattern_break,generated,,find_bug-0038
+,Pro Forma!D18,Waterfall!C19,wrong_year,False,,find_bug,False,,False,0.0,False,pattern_break,generated,,find_bug-0039
+,Pro Forma!D18,Pro Forma!F29,off_by_one,False,,find_bug,False,,False,0.0,True,pattern_break,generated,,find_bug-0040
+,Pro Forma!D18,Pro Forma!F29,sign_flip,False,,find_bug,False,,False,0.0,True,pattern_break,generated,,find_bug-0041
+,Pro Forma!E59,Pro Forma!E59,plug,True,,find_bug,True,,False,1.0,True,pattern_break,generated,,find_bug-0042
+,Pro Forma!D18,Pro Forma!G29,wrong_year,False,,find_bug,False,,False,0.0,True,pattern_break,generated,,find_bug-0043
+,Pro Forma!D18,Debt Schedule!C18,off_by_one,False,,find_bug,False,,False,0.0,False,pattern_break,generated,,find_bug-0044
+,Pro Forma!D18,Waterfall!C25,sign_flip,False,,find_bug,False,,True,0.0,False,pattern_break,generated,,find_bug-0045
+,Pro Forma!I34,Pro Forma!I34,plug,True,,find_bug,False,,False,0.5,False,pattern_break,generated,,find_bug-0046
+,Pro Forma!D18,Waterfall!C19,wrong_year,False,,find_bug,False,,False,0.0,False,pattern_break,generated,,find_bug-0047
+,Debt Schedule!D12,Debt Schedule!D12,off_by_one,True,,find_bug,True,,False,1.0,True,pattern_break,generated,,find_bug-0048
+,Pro Forma!D18,Pro Forma!H24,sign_flip,False,,find_bug,False,,True,0.0,True,pattern_break,generated,,find_bug-0049
+,Debt Schedule!F11,Debt Schedule!F11,plug,True,,find_bug,True,,True,1.0,True,pattern_break,generated,,find_bug-0050
+,Pro Forma!D18,Pro Forma!G28,wrong_year,False,,find_bug,False,,False,0.0,True,pattern_break,generated,,find_bug-0051
+,Pro Forma!D18,Waterfall!C15,off_by_one,False,,find_bug,False,,True,0.0,False,pattern_break,generated,,find_bug-0052
+,Pro Forma!D18,Waterfall!C15,sign_flip,False,,find_bug,False,,True,0.0,False,pattern_break,generated,,find_bug-0053
+,Waterfall!C21,Waterfall!C21,plug,True,,find_bug,False,,False,0.5,False,pattern_break,generated,,find_bug-0054
+,Pro Forma!D18,Waterfall!C15,wrong_year,False,,find_bug,False,,True,0.0,False,pattern_break,generated,,find_bug-0055
+,Pro Forma!E41,Pro Forma!E41,off_by_one,True,,find_bug,True,,True,1.0,True,pattern_break,generated,,find_bug-0056
+,Pro Forma!F45,Pro Forma!F45,sign_flip,True,,find_bug,True,,True,1.0,True,pattern_break,generated,,find_bug-0057
+,Debt Schedule!E8,Debt Schedule!E8,plug,True,,find_bug,True,,True,1.0,True,pattern_break,generated,,find_bug-0058
+,Pro Forma!D18,Pro Forma!G23,wrong_year,False,,find_bug,False,,False,0.0,True,pattern_break,generated,,find_bug-0059
+,Pro Forma!D18,Waterfall!C22,off_by_one,False,,find_bug,False,,True,0.0,False,pattern_break,generated,,find_bug-0060
+,Pro Forma!D18,Waterfall!C19,sign_flip,False,,find_bug,False,,False,0.0,False,pattern_break,generated,,find_bug-0061
+,Returns!C24,Returns!C24,plug,True,,find_bug,False,,False,0.5,False,pattern_break,generated,,find_bug-0062
+,Pro Forma!D18,Waterfall!C19,wrong_year,False,,find_bug,False,,False,0.0,False,pattern_break,generated,,find_bug-0063
+,Pro Forma!D18,Debt Schedule!C9,off_by_one,False,,find_bug,False,,True,0.0,True,pattern_break,generated,,find_bug-0064
+,Pro Forma!F41,Pro Forma!F41,sign_flip,True,,find_bug,True,,True,1.0,True,pattern_break,generated,,find_bug-0065
+,Pro Forma!F41,Pro Forma!F41,plug,True,,find_bug,True,,True,1.0,True,pattern_break,generated,,find_bug-0066
+,Pro Forma!D18,Pro Forma!H23,wrong_year,False,,find_bug,False,,True,0.0,True,pattern_break,generated,,find_bug-0067
+,Pro Forma!D18,Assumptions!C34,off_by_one,False,,find_bug,False,,True,0.0,False,pattern_break,generated,,find_bug-0068
+,Pro Forma!D18,Pro Forma!C14,sign_flip,False,,find_bug,False,,True,0.0,False,pattern_break,generated,,find_bug-0069
+,Pro Forma!I23,Pro Forma!I23,plug,True,,find_bug,False,,False,0.5,False,pattern_break,generated,,find_bug-0070
+,Pro Forma!D18,Waterfall!C19,wrong_year,False,,find_bug,False,,False,0.0,False,pattern_break,generated,,find_bug-0071
+,Pro Forma!G22,Pro Forma!G22,off_by_one,True,,find_bug,True,,True,1.0,True,pattern_break,generated,,find_bug-0072
+,Pro Forma!G18,Pro Forma!G18,sign_flip,True,,find_bug,True,,True,1.0,True,pattern_break,generated,,find_bug-0073
+,Debt Schedule!F12,Debt Schedule!F12,plug,True,,find_bug,True,,False,1.0,True,pattern_break,generated,,find_bug-0074
+,Pro Forma!D18,Pro Forma!H28,wrong_year,False,,find_bug,False,,True,0.0,True,pattern_break,generated,,find_bug-0075
+,Pro Forma!D18,Pro Forma!D35,off_by_one,False,,find_bug,False,,False,0.0,False,pattern_break,generated,,find_bug-0076
+,Pro Forma!D18,Assumptions!C34,sign_flip,False,,find_bug,False,,True,0.0,False,pattern_break,generated,,find_bug-0077
+,Returns!C22,Returns!C22,plug,True,,find_bug,False,,True,0.5,False,pattern_break,generated,,find_bug-0078
+,Pro Forma!D18,Waterfall!C19,wrong_year,False,,find_bug,False,,True,0.0,False,pattern_break,generated,,find_bug-0079
+,Pro Forma!G18,Pro Forma!G18,off_by_one,True,,find_bug,True,,True,1.0,True,pattern_break,generated,,find_bug-0080
+,Pro Forma!D18,Pro Forma!D59,sign_flip,False,,find_bug,False,,False,0.0,True,pattern_break,generated,,find_bug-0081
+,Pro Forma!D27,Pro Forma!D27,plug,True,,find_bug,True,,False,1.0,True,pattern_break,generated,,find_bug-0082
+,Pro Forma!D18,Pro Forma!F29,wrong_year,False,,find_bug,False,,False,0.0,True,pattern_break,generated,,find_bug-0083
+,Pro Forma!D18,Waterfall!C21,off_by_one,False,,find_bug,False,,False,0.0,False,pattern_break,generated,,find_bug-0084
+,Pro Forma!D18,Pro Forma!C58,sign_flip,False,,find_bug,False,,True,0.0,False,pattern_break,generated,,find_bug-0085
+,Pro Forma!D18,Assumptions!C12,plug,False,,find_bug,False,,True,0.0,False,pattern_break,generated,,find_bug-0086
+,Pro Forma!D18,Waterfall!C15,wrong_year,False,,find_bug,False,,False,0.0,False,pattern_break,generated,,find_bug-0087
+,Pro Forma!E34,Pro Forma!E34,off_by_one,True,,find_bug,True,,True,1.0,True,pattern_break,generated,,find_bug-0088
+,Pro Forma!E21,Pro Forma!E21,sign_flip,True,,find_bug,True,,True,1.0,True,pattern_break,generated,,find_bug-0089
+,Debt Schedule!C11,Debt Schedule!C11,plug,True,,find_bug,True,,True,1.0,True,pattern_break,generated,,find_bug-0090
+,Pro Forma!D18,Pro Forma!G28,wrong_year,False,,find_bug,False,,False,0.0,True,pattern_break,generated,,find_bug-0091
+,Pro Forma!D18,Waterfall!C19,off_by_one,False,,find_bug,False,,False,0.0,False,pattern_break,generated,,find_bug-0092
+,Pro Forma!D18,Waterfall!C19,sign_flip,False,,find_bug,False,,True,0.0,False,pattern_break,generated,,find_bug-0093
+,Pro Forma!C13,Pro Forma!C13,plug,True,,find_bug,False,,True,0.5,False,pattern_break,generated,,find_bug-0094
+,Pro Forma!D18,Waterfall!C19,wrong_year,False,,find_bug,False,,True,0.0,False,pattern_break,generated,,find_bug-0095
+,Pro Forma!G22,Pro Forma!G22,off_by_one,True,,find_bug,True,,True,1.0,True,pattern_break,generated,,find_bug-0096
+,Pro Forma!F21,Pro Forma!F21,sign_flip,True,,find_bug,True,,True,1.0,True,pattern_break,generated,,find_bug-0097
+,Pro Forma!G21,Pro Forma!G21,plug,True,,find_bug,True,,False,1.0,True,pattern_break,generated,,find_bug-0098
+,Pro Forma!D18,Pro Forma!G28,wrong_year,False,,find_bug,False,,False,0.0,True,pattern_break,generated,,find_bug-0099
+0.0918151712184021,,,,,0.09181517121818294,compute,,lp_irr,,1.0,,label_lookup,trace,False,from-tr-0001
+0.0119537758518594,,,,,0.01195377585185236,compute,,lp_irr,,1.0,,label_lookup,trace,False,from-tr-0002
+0.0787455352371303,,,,,0.04961478304687739,whatif,,lp_irr,,0.0,,label_lookup,trace,True,from-tr-0003
+0.0496147830466154,,,,,0.04961478304687739,whatif,,lp_irr,,1.0,,edit_recalc,trace,False,from-tr-0003
+0.75,,,,,0.07853053609957295,whatif,,lp_irr,,0.0,,label_lookup,trace,False,from-tr-0004
+0.65,,,,,0.07853053609957295,whatif,,lp_irr,,0.0,,edit_recalc,trace,False,from-tr-0004
+,Pro Forma!F20,Pro Forma!F20,from_trace,True,,find_bug,True,,True,1.0,True,pattern_break,trace,,from-tr-0005
+,Pro Forma!D18,Pro Forma!G29,from_trace,False,,find_bug,False,,False,0.0,True,pattern_break,trace,,from-tr-0006
+1.24670245032338,,,,,1.2467024503233832,compute,,y1_dscr,,1.0,,label_lookup,trace,False,from-tr-0007
+9377331.56398791,,,,,9377331.563987909,compute,,exit_value,,1.0,,label_lookup,trace,False,from-tr-0009
